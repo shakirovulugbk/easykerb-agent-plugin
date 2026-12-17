@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "easykerb": { "url": "https://easykerb.com/api/mcp" }
+  }
+}

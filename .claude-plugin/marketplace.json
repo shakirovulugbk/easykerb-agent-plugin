@@ -1,0 +1,14 @@
+{
+  "name": "easykerb",
+  "owner": {
+    "name": "Easykerb",
+    "email": "hello@easykerb.com"
+  },
+  "plugins": [
+    {
+      "name": "easykerb",
+      "source": "./",
+      "description": "Check a public website for WCAG 2.2 accessibility problems in a real browser and fix them in your code. Free, no account."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "easykerb",
+  "description": "Check a public website for WCAG 2.2 accessibility problems in a real browser and fix them in your code. Free, no account.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Easykerb",
+    "email": "hello@easykerb.com"
+  },
+  "homepage": "https://easykerb.com/tools/mcp/",
+  "repository": "https://github.com/shakirovulugbk/easykerb-agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "accessibility",
+    "wcag",
+    "a11y",
+    "axe-core",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://easykerb.com/privacy/"
+}
