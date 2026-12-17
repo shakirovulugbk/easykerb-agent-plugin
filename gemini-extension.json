@@ -1,0 +1,8 @@
+{
+  "name": "easykerb",
+  "version": "1.0.0",
+  "description": "Check a public website for WCAG 2.2 accessibility problems in a real browser and fix them in your code. Free, no account.",
+  "mcpServers": {
+    "easykerb": { "type": "http", "url": "https://easykerb.com/api/mcp" }
+  }
+}

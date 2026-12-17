@@ -16,6 +16,12 @@ The plugin contains:
 /plugin install easykerb@easykerb
 ```
 
+**Gemini CLI**
+
+```
+gemini extensions install https://github.com/shakirovulugbk/easykerb-agent-plugin
+```
+
 **Only the MCP server**
 
 ```
