@@ -16,5 +16,9 @@
     "axe-core",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://easykerb.com/privacy/"
+  "privacyPolicyUrl": "https://easykerb.com/privacy/",
+  "displayName": "Easykerb",
+  "supportUrl": "https://github.com/shakirovulugbk/easykerb-agent-plugin/issues",
+  "documentationUrl": "https://easykerb.com/tools/mcp/",
+  "termsOfServiceUrl": "https://easykerb.com/terms/"
 }
