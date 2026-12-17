@@ -23,7 +23,7 @@ claude mcp add --transport http easykerb https://easykerb.com/api/mcp
 codex mcp add easykerb --url https://easykerb.com/api/mcp
 ```
 
-For Cursor (now Grok Build), add this to `.cursor/mcp.json`:
+For Cursor, add this to `.cursor/mcp.json`:
 
 ```json
 { "mcpServers": { "easykerb": { "url": "https://easykerb.com/api/mcp" } } }
